@@ -1,9 +1,9 @@
 1. Account creation and authentication with guest/demo login
 
-2. Hostings
+2. Listings
 
-3. Search for Hostings
+3. Bookings
 
-4. Browsing Page
+4. Reviews
 
-5. Messaging between users
+5. Map of all listings
