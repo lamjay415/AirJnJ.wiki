@@ -5,3 +5,5 @@
 3. Search for Hostings
 
 4. Browsing Page
+
+5. Messaging between users
