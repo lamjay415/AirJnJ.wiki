@@ -1,4 +1,4 @@
-{
+```{
     entities: {
         users: {
             1: {
@@ -40,4 +40,4 @@
         currentUserId: 2,
         currentUserLocation: "1000 Test Ave, San Francisco, CA 94100"
     }
-}
+}```
