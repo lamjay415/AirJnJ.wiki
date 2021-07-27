@@ -22,7 +22,7 @@
 + /trips/:tripId
   + TripShow
 + /trips/:tripId/edit
-  +TripForm
+  + TripForm
 
 
   
