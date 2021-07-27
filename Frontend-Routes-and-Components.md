@@ -14,7 +14,7 @@
 + /hosting/:hostingId
   + HostingShow
 + /hosting/:hostingId/edit
-  +hostingForm
+  + HostingForm
 + /trips
   + TripIndex
 + /trips/new
