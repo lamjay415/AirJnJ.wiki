@@ -9,11 +9,20 @@
     + ListingIndexItem
 + /users/:userId
   + ProfileComponent
-+ /listing/new
-  + ListingForm
-+ /listing/:listingId
-  + ListingShow
-+ /listing/:listingId/edit
-  +ListingForm
++ /hosting/new
+  + HostingForm
++ /hosting/:hostingId
+  + HostingShow
++ /hosting/:hostingId/edit
+  +hostingForm
++ /trips
+  + TripIndex
++ /trips/new
+  + TripForm
++ /trips/:tripId
+  + TripShow
++ /trips/:tripId/edit
+  +TripForm
+
 
   
