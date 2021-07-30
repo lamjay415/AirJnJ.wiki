@@ -39,5 +39,10 @@
     session: {
         currentUserId: 2,
         currentUserLocation: "1000 Test Ave, San Francisco, CA 94100"
+    },
+    errors: {
+        login: ['Invalid login'],
+        hosting: ['Hosting price cannot be blank']
     }
+
 }
