@@ -14,4 +14,17 @@ Clonebnb, is a room hosting application that allows users to rent out their hous
       + will be able to edit their hostings
 
 4. Listings
-  + users 
+   + Users will be able to view a list of rooms hosted by other users
+   + Logged in users
+      + will be able to reserve a room on their preferred dates
+      + will be able to edit their reservations
+
+5. Google Map
+   + Users will have a map display for hostings around their desired area
+   + Users will be able to click on a listing to see the location on the map
+
+6. Listings Search
+   + Users will be able to search for listings with specific criteria, ie: City, check in date
+
+7. Production README 
+  
