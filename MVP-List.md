@@ -1,18 +1,17 @@
-1. Account creation and authentication with guest/demo login
-   + user signup
-   + user login
-   + user logout
-   + Logged in users will stay logged in until logout
+Clonebnb, is a room hosting application that allows users to rent out their houses/apartments/rooms while also, giving users a platform to search for places in their desired area.  
 
-2. Listings
-  + users will be able to view all listings
-  + each listings will have their own show page
-  + users will be able to search listings by criteria
+1. Hosting on Heroku
+
+2. User Authentication: signup, login, logout, and guest/demo account
+   + Users can sign up, login, and log out their account
+   + Users can use a demo account for testing
+   + Users cannot reserve or host without logging in
 
 3. Hostings
-  + users will be able to host their rooms
-  + users will have a list of their own hostings
-  + users will be able to edit their hostings
+  + Logged in users
+     + will be able to host their rooms
+     + will have a list of their own hostings
+     + will be able to edit their hostings
 
-5. Map of all listings
-  + google map of listings in a user's area
+4. Listings
+  + users 
