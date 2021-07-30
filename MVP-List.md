@@ -8,10 +8,10 @@ Clonebnb, is a room hosting application that allows users to rent out their hous
    + Users cannot reserve or host without logging in
 
 3. Hostings
-  + Logged in users
-     + will be able to host their rooms
-     + will have a list of their own hostings
-     + will be able to edit their hostings
+   + Logged in users
+      + will be able to host their rooms
+      + will have a list of their own hostings
+      + will be able to edit their hostings
 
 4. Listings
   + users 
