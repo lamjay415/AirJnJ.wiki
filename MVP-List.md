@@ -1,5 +1,5 @@
 1. Account creation and authentication with guest/demo login
-  + user signup
+  ++ user signup
   + user login
   + user logout
   + Logged in users will stay logged in until logout
