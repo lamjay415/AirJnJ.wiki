@@ -17,15 +17,13 @@
 | property_type_group | string  | not null                       |
 | property_type       | string  | not null                       |
 | privacy_type        | string  | not null                       |
-| price               | float   | not null                       |
+| price               | decimal | not null                       |
 | location            | string  | not null                       |
-| num_guests          | integer | not null                       |
+| max_guests          | integer | not null                       |
 | num_beds            | integer | not null                       |
 | num_bedrooms        | integer | not null                       |
 | num_bathrooms       | integer | not null                       |
 | amenities           | string  | optional                       |
-| guest_favorites     | string  | optional                       |
-| safety_items        | string  | optional                       |
 | title               | string  | not null                       |
 | description         | text    | not null                       |
 
