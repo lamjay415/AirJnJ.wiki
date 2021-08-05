@@ -9,6 +9,8 @@
     + ListingIndexItem
 + `/users/:userId`
   + ProfileComponent
++ `/hostings/`
+  + HostingIndex
 + `/hosting/new`
   + HostingForm
 + `/hosting/:hostingId`
