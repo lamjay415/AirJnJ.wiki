@@ -1,4 +1,4 @@
-# Welcome to the Clonebnb wiki!
+# Welcome to the Airjnj wiki!
 
 [Clonebnb Live](https://github.com/lamjay415/Clonebnb/wiki/Home)
 
